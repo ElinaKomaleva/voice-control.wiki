@@ -1,8 +1,11 @@
-# Stages of development:
-### 1. Search tools
-### 2. Architecture development
-### 3. Implementation of software modules
-### 4. Development of a test application
+# Stages of development
+
+Stages: | Status
+------------------------ | -------
+1. Search tools | completed
+2. Architecture development | completed
+3. Implementation of software modules | not completed
+4. Development of a test application | not completed
 
 ***
 
