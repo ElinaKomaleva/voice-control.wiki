@@ -1,5 +1,5 @@
 * [Home](https://github.com/ElinaKomaleva/voice-control/wiki)
-* [Home](https://github.com/ElinaKomaleva/voice-control/wiki/)
-* Getting Started
-* Documentation
-* Tools
+* [Information](https://github.com/ElinaKomaleva/voice-control/wiki/information)
+* [Getting Started](https://github.com/ElinaKomaleva/voice-control/wiki/getting Started)
+* [Documentation](https://github.com/ElinaKomaleva/voice-control/wiki/documentation)
+* [Tools](https://github.com/ElinaKomaleva/voice-control/wiki/tools)
