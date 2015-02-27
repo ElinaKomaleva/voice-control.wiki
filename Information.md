@@ -1,6 +1,6 @@
 # Stages of development
 
-Stages: | Status
+Stages: | Status:
 ------------------------ | -------
 1. Search tools | completed
 2. Architecture development | completed
