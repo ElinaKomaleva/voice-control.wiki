@@ -1,13 +1,15 @@
 # The application contains:
 
-### representation module
+### Representation module
+
+
+### Voice processing module
 уа
 
-### voice processing module
-уа
-
-### data processing module
+### Data processing module
 ау
 
-### a control module
+### A control module
 уа
+
+### database
