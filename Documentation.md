@@ -13,4 +13,4 @@ Analysis of the received information/
 Control the current process and decision-making.
 
 ### - Database
-information storage.
+Information storage.
