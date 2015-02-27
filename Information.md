@@ -11,4 +11,4 @@ Stages: | Status
 
 Author: Elina Komaleva, e-mail - elza.kom@gmail.com
 
-University: IFMO
+University: ITMO
