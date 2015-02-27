@@ -1,6 +1,6 @@
 # Automated call center
 
 ***
-![Voice-activated control](http://androidj.ru/wp-content/uploads/2013/07/1373883885_896090340.jpg)
+![Voice-activated control](http://nanc.hostenko.com/wp-content/uploads/2014/12/serv_call1.png)
 
 
