@@ -18,3 +18,5 @@ Call centres are the subject of complaints by callers who find the staff often d
 * quality
 * speed
 * improvement
+
+## [Getting started with us](https://github.com/ElinaKomaleva/voice-control/wiki/Getting-started)
