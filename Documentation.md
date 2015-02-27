@@ -1,15 +1,16 @@
 # The application contains:
 
 ### Representation module
-
+Test application. UI interface to the application.
 
 ### Voice processing module
-уа
+Fixing the voices and translating the text.
 
 ### Data processing module
-ау
+Analysis of the received information/
 
 ### A control module
-уа
+Control the current process and decision-making.
 
-### database
+### Database
+information storage.
